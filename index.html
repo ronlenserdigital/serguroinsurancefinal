@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguro Insurance Center | Williamsburg, VA — Auto Insurance, SR-22 & FR-44</title>
+  <meta name="description" content="Same-day auto insurance in Williamsburg, VA. SR-22 and FR-44 filings, affordable monthly payments, bilingual service. Walk-ins welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-shield">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 4 L56 12 V30 C56 44 46 54 32 60 C18 54 8 44 8 30 V12 Z" stroke="currentColor" stroke-width="2" fill="none"/>
+        <path d="M20 30 L28 38 L44 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <span data-en="Williamsburg, VA" data-es="Williamsburg, VA">Williamsburg, VA</span>
+        </span>
+        <span class="topbar-item topbar-hide-mobile">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span data-en="Walk-ins Welcome" data-es="Atención Sin Cita">Walk-ins Welcome</span>
+        </span>
+        <span class="topbar-item topbar-hide-mobile">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16l-3 3V6a2 2 0 012-2h12a2 2 0 012 2v10a2 2 0 01-2 2H9z"/></svg>
+          <span data-en="Se habla español" data-es="English Spoken">Se habla español</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-pill">
+            <span class="lang-option active" data-lang-option="en">EN</span>
+            <span class="lang-option" data-lang-option="es">ES</span>
+            <span class="lang-slider"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 3 L42 9 V23 C42 34 34 42 24 46 C14 42 6 34 6 23 V9 Z" fill="var(--teal)" opacity="0.15"/>
+            <path d="M24 3 L42 9 V23 C42 34 34 42 24 46 C14 42 6 34 6 23 V9 Z" stroke="var(--teal)" stroke-width="1.8" fill="none"/>
+            <path d="M16 26 C16 22 19 20 22 20 L26 20 C29 20 32 22 32 26 L32 28 L16 28 Z M18 28 L30 28" stroke="var(--teal-light)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+            <circle cx="20" cy="30" r="1.5" fill="var(--teal-light)"/>
+            <circle cx="28" cy="30" r="1.5" fill="var(--teal-light)"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-primary">SEGURO</span>
+          <span class="logo-secondary">INSURANCE CENTER</span>
+          <span class="logo-tagline" data-en="Safe. Simple. Seguro." data-es="Seguro. Simple. Confiable.">Safe. Simple. Seguro.</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
+        <li><a href="#sr22" data-en="SR-22 / FR-44" data-es="SR-22 / FR-44">SR-22 / FR-44</a></li>
+        <li><a href="#about" data-en="About" data-es="Nosotros">About</a></li>
+        <li><a href="#visit" data-en="Visit Us" data-es="Visítanos">Visit Us</a></li>
+        <li><a href="#contact" data-en="Contact" data-es="Contacto">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="tel:7577039595" class="nav-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>757-703-9595</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge reveal" data-delay="0">
+          <span class="badge-dot"></span>
+          <span data-en="Now Open in Williamsburg" data-es="Ya Abierto en Williamsburg">Now Open in Williamsburg</span>
+        </div>
+
+        <h1 class="hero-title reveal" data-delay="100">
+          <span class="title-line" data-en="Real coverage." data-es="Cobertura real.">Real coverage.</span>
+          <span class="title-line" data-en="Real people." data-es="Gente real.">Real people.</span>
+          <span class="title-line title-accent" data-en="Real fast." data-es="Rápido de verdad.">Real fast.</span>
+        </h1>
+
+        <p class="hero-sub reveal" data-delay="200"
+          data-en="Same-day auto insurance, SR-22 and FR-44 filings, and affordable monthly payments — from a local office you can actually walk into. New in town. Not new to the business."
+          data-es="Seguro de auto el mismo día, SR-22 y FR-44, y pagos mensuales accesibles — desde una oficina local a la que puedes entrar sin cita. Nuevos en la ciudad. No nuevos en el negocio.">
+          Same-day auto insurance, SR-22 and FR-44 filings, and affordable monthly payments — from a local office you can actually walk into. New in town. Not new to the business.
+        </p>
+
+        <div class="hero-actions reveal" data-delay="300">
+          <a href="tel:7577039595" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <span data-en="Call Now" data-es="Llámanos">Call Now</span>
+          </a>
+          <a href="https://wa.me/17573771511" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span data-en="Text / WhatsApp" data-es="Texto / WhatsApp">Text / WhatsApp</span>
+          </a>
+          <a href="sms:7573771511" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            <span data-en="Send Text" data-es="Enviar Texto">Send Text</span>
+          </a>
+        </div>
+
+        <div class="hero-trust reveal" data-delay="400">
+          <div class="trust-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span data-en="Same-day coverage" data-es="Cobertura el mismo día">Same-day coverage</span>
+          </div>
+          <div class="trust-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 5-4 9-9 9s-9-4-9-9 4-9 9-9c2 0 4 .7 5.5 2"/></svg>
+            <span data-en="SR-22 & FR-44 filed fast" data-es="SR-22 y FR-44 al instante">SR-22 & FR-44 filed fast</span>
+          </div>
+          <div class="trust-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <span data-en="Bilingual service" data-es="Servicio bilingüe">Bilingual service</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" data-delay="350">
+        <div class="card-tagline">
+          <span class="card-tagline-text" data-en="Safe. Simple. Seguro." data-es="Seguro. Simple. Confiable.">Safe. Simple. Seguro.</span>
+          <span class="card-tagline-sub" data-en="Get a fast quote today — we make it easy." data-es="Cotización rápida hoy — lo hacemos fácil.">Get a fast quote today — we make it easy.</span>
+        </div>
+
+        <div class="card-header">
+          <div class="card-header-left">
+            <div class="card-shield">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 4 L42 10 V24 C42 34 34 42 24 45 C14 42 6 34 6 24 V10 Z" fill="var(--teal)" opacity="0.2"/>
+                <path d="M24 4 L42 10 V24 C42 34 34 42 24 45 C14 42 6 34 6 24 V10 Z" stroke="var(--teal-light)" stroke-width="1.5"/>
+                <path d="M16 26 C16 22 19 20 22 20 L26 20 C29 20 32 22 32 26 L32 28 L16 28 Z" stroke="#fff" stroke-width="1.5" fill="none"/>
+              </svg>
+            </div>
+            <div>
+              <div class="card-eyebrow" data-en="Free Quote" data-es="Cotización Gratis">Free Quote</div>
+              <div class="card-title" data-en="Takes under 2 minutes" data-es="Menos de 2 minutos">Takes under 2 minutes</div>
+            </div>
+          </div>
+          <span class="card-badge" data-en="FREE" data-es="GRATIS">FREE</span>
+        </div>
+
+        <!-- Step Indicator -->
+        <div class="step-indicator">
+          <div class="step-dot active" data-step="1">
+            <span class="step-num">1</span>
+            <span class="step-label" data-en="Basics" data-es="Básico">Basics</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="2">
+            <span class="step-num">2</span>
+            <span class="step-label" data-en="Driver" data-es="Conductor">Driver</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="3">
+            <span class="step-num">3</span>
+            <span class="step-label" data-en="Vehicle" data-es="Vehículo">Vehicle</span>
+          </div>
+        </div>
+
+        <form class="card-form" id="quickQuote" novalidate>
+
+          <!-- STEP 1 -->
+          <div class="form-step active" data-step="1">
+            <div class="form-row">
+              <label>
+                <span class="form-label">
+                  <span data-en="Full Name" data-es="Nombre Completo">Full Name</span>
+                  <span class="req">*</span>
+                </span>
+                <input type="text" name="name" required data-en-placeholder="Jane Doe" data-es-placeholder="Juan Pérez" placeholder="Jane Doe" />
+              </label>
+            </div>
+
+            <div class="form-grid-2">
+              <label>
+                <span class="form-label">
+                  <span data-en="Phone" data-es="Teléfono">Phone</span>
+                  <span class="req">*</span>
+                </span>
+                <input type="tel" name="phone" required placeholder="(757) 000-0000" />
+              </label>
+              <label>
+                <span class="form-label">
+                  <span data-en="ZIP Code" data-es="Código Postal">ZIP Code</span>
+                  <span class="req">*</span>
+                </span>
+                <input type="text" name="zip" required inputmode="numeric" maxlength="5" placeholder="23185" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label">
+                  <span data-en="Type of Coverage" data-es="Tipo de Cobertura">Type of Coverage</span>
+                  <span class="req">*</span>
+                </span>
+                <select name="coverage" required>
+                  <option value="" data-en="Select coverage" data-es="Selecciona cobertura">Select coverage</option>
+                  <option value="auto" data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</option>
+                  <option value="sr22" data-en="SR-22 Filing" data-es="Trámite SR-22">SR-22 Filing</option>
+                  <option value="fr44" data-en="FR-44 Filing" data-es="Trámite FR-44">FR-44 Filing</option>
+                  <option value="commercial" data-en="Commercial Insurance" data-es="Seguro Comercial">Commercial Insurance</option>
+                  <option value="compare" data-en="Compare Rates" data-es="Comparar Precios">Compare Rates</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Email" data-es="Correo">Email</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="email" name="email" placeholder="you@example.com" />
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary btn-block" data-next="2">
+                <span data-en="Continue" data-es="Continuar">Continue</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <button type="submit" class="btn-link" data-en="Skip to Submit →" data-es="Saltar al Final →">Skip to Submit →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="form-step" data-step="2">
+            <p class="step-note" data-en="Optional — helps us give you a more accurate quote." data-es="Opcional — nos ayuda a darte una cotización más precisa.">Optional — helps us give you a more accurate quote.</p>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Date of Birth" data-es="Fecha de Nacimiento">Date of Birth</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="date" name="dob" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <span class="form-label form-label-optional">
+                <span data-en="Any tickets or accidents in the last 3 years?" data-es="¿Multas o accidentes en los últimos 3 años?">Any tickets or accidents in the last 3 years?</span>
+                <span class="opt" data-en="optional" data-es="opcional">optional</span>
+              </span>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="history" value="none" />
+                  <span data-en="None" data-es="Ninguno">None</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="history" value="tickets" />
+                  <span data-en="Tickets" data-es="Multas">Tickets</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="history" value="accident" />
+                  <span data-en="Accident(s)" data-es="Accidente(s)">Accident(s)</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="history" value="both" />
+                  <span data-en="Both" data-es="Ambos">Both</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-actions form-actions-split">
+              <button type="button" class="btn btn-ghost btn-ghost-dark" data-prev="1">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                <span data-en="Back" data-es="Atrás">Back</span>
+              </button>
+              <button type="button" class="btn btn-primary" data-next="3">
+                <span data-en="Continue" data-es="Continuar">Continue</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+            <button type="submit" class="btn-link btn-link-center" data-en="Skip to Submit →" data-es="Saltar al Final →">Skip to Submit →</button>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="form-step" data-step="3">
+            <p class="step-note" data-en="Optional — if you have this ready, great. If not, we'll grab it on the call." data-es="Opcional — si lo tienes a mano, genial. Si no, lo tomamos en la llamada.">Optional — if you have this ready, great. If not, we'll grab it on the call.</p>
+
+            <div class="form-grid-2">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Year" data-es="Año">Year</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="text" name="year" placeholder="2020" maxlength="4" inputmode="numeric" />
+              </label>
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Make" data-es="Marca">Make</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="text" name="make" placeholder="Toyota" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Model" data-es="Modelo">Model</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="text" name="model" placeholder="Camry" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="VIN (if preferred)" data-es="VIN (si prefieres)">VIN (if preferred)</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="text" name="vin" placeholder="17 characters" maxlength="17" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="form-label form-label-optional">
+                  <span data-en="Other Household Drivers" data-es="Otros Conductores del Hogar">Other Household Drivers</span>
+                  <span class="opt" data-en="optional" data-es="opcional">optional</span>
+                </span>
+                <input type="text" name="drivers" data-en-placeholder="e.g. spouse, 2 teen drivers" data-es-placeholder="ej. esposa, 2 conductores jóvenes" placeholder="e.g. spouse, 2 teen drivers" />
+              </label>
+            </div>
+
+            <div class="form-actions form-actions-split">
+              <button type="button" class="btn btn-ghost btn-ghost-dark" data-prev="2">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                <span data-en="Back" data-es="Atrás">Back</span>
+              </button>
+              <button type="submit" class="btn btn-primary">
+                <span data-en="Send My Quote" data-es="Enviar Cotización">Send My Quote</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="form-note" data-en="We'll call or text you right after you submit — usually same business day." data-es="Te llamamos o enviamos mensaje al instante — usualmente el mismo día hábil.">We'll call or text you right after you submit — usually same business day.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span data-en="Scroll" data-es="Desliza">Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item"><span data-en="Same-Day Coverage" data-es="Cobertura El Mismo Día">Same-Day Coverage</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="SR-22 & FR-44" data-es="SR-22 y FR-44">SR-22 & FR-44</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Affordable Monthly Payments" data-es="Pagos Mensuales Accesibles">Affordable Monthly Payments</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Walk-Ins Welcome" data-es="Atención Sin Cita">Walk-Ins Welcome</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Se Habla Español" data-es="Se Habla Español">Se Habla Español</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Same-Day Coverage" data-es="Cobertura El Mismo Día">Same-Day Coverage</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="SR-22 & FR-44" data-es="SR-22 y FR-44">SR-22 & FR-44</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Affordable Monthly Payments" data-es="Pagos Mensuales Accesibles">Affordable Monthly Payments</span></span>
+      <span class="marquee-dot">◆</span>
+      <span class="marquee-item"><span data-en="Walk-Ins Welcome" data-es="Atención Sin Cita">Walk-Ins Welcome</span></span>
+      <span class="marquee-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-en="What We Do" data-es="Lo Que Hacemos">What We Do</span>
+        <h2 class="section-title" data-en="Insurance that actually covers you." data-es="Seguro que sí te cubre.">Insurance that actually covers you.</h2>
+        <p class="section-sub"
+          data-en="Whether your rate jumped, you got a ticket, or the DMV is asking for an SR-22 or FR-44 — we handle it in-house, same day, with payment plans that work for you."
+          data-es="Si te subió el precio, te dieron una multa, o el DMV te pide un SR-22 o FR-44 — lo hacemos aquí mismo, el mismo día, con planes de pago que te funcionan.">
+          Whether your rate jumped, you got a ticket, or the DMV is asking for an SR-22 or FR-44 — we handle it in-house, same day, with payment plans that work for you.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card service-card-featured">
+          <div class="service-number">01</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 30 L8 22 L12 18 L14 12 L34 12 L36 18 L40 22 L40 30 Z" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="14" cy="32" r="3" stroke="currentColor" stroke-width="2"/><circle cx="34" cy="32" r="3" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</h3>
+          <p data-en="Personalized coverage that fits your car, your driving history, and your budget. Same-day policies, zero runaround." data-es="Cobertura personalizada para tu auto, tu historial y tu presupuesto. Pólizas el mismo día, sin vueltas.">Personalized coverage that fits your car, your driving history, and your budget. Same-day policies, zero runaround.</p>
+          <ul class="service-list">
+            <li data-en="Liability, full coverage & more" data-es="Responsabilidad, cobertura completa y más">Liability, full coverage & more</li>
+            <li data-en="Instant proof of insurance" data-es="Comprobante al instante">Instant proof of insurance</li>
+            <li data-en="Multi-car discounts" data-es="Descuentos por varios autos">Multi-car discounts</li>
+          </ul>
+          <a href="#contact" class="service-link">
+            <span data-en="Get a quote" data-es="Cotizar">Get a quote</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">02</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 L38 12 V24 C38 32 32 38 24 42 C16 38 10 32 10 24 V12 Z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M18 24 L22 28 L30 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-en="SR-22 Filing" data-es="Trámite SR-22">SR-22 Filing</h3>
+          <p data-en="DMV says you need an SR-22? We file it electronically the same day so you can get back on the road legally — fast." data-es="¿El DMV te pide un SR-22? Lo tramitamos electrónicamente el mismo día para que vuelvas a manejar legal — rápido.">DMV says you need an SR-22? We file it electronically the same day so you can get back on the road legally — fast.</p>
+          <a href="#sr22" class="service-link">
+            <span data-en="Learn more" data-es="Más info">Learn more</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">03</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 10 H36 V38 H12 Z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M18 18 H30 M18 24 H30 M18 30 H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-en="FR-44 Filing" data-es="Trámite FR-44">FR-44 Filing</h3>
+          <p data-en="Virginia's higher-limit certificate. We handle the paperwork, the filing, and the monthly payments so you don't get stuck." data-es="El certificado de límites más altos de Virginia. Nos encargamos de los papeles, el trámite y los pagos mensuales para que no te atrases.">Virginia's higher-limit certificate. We handle the paperwork, the filing, and the monthly payments so you don't get stuck.</p>
+          <a href="#sr22" class="service-link">
+            <span data-en="Learn more" data-es="Más info">Learn more</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">04</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8 V40 M16 16 C16 12 20 10 24 10 C28 10 32 12 32 16 C32 20 28 21 24 22 C20 23 16 24 16 28 C16 32 20 34 24 34 C28 34 32 32 32 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+          </div>
+          <h3 data-en="Monthly Payments" data-es="Pagos Mensuales">Monthly Payments</h3>
+          <p data-en="Low down payments, flexible monthly billing. Coverage you can actually afford — no giant upfront hit to your wallet." data-es="Enganches bajos, pagos mensuales flexibles. Cobertura que sí puedes pagar — sin un golpe enorme al bolsillo.">Low down payments, flexible monthly billing. Coverage you can actually afford — no giant upfront hit to your wallet.</p>
+          <a href="#contact" class="service-link">
+            <span data-en="See options" data-es="Ver opciones">See options</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">05</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 18 H36 M12 30 H36 M24 8 C18 14 18 34 24 40 C30 34 30 14 24 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </div>
+          <h3 data-en="Rate Comparison" data-es="Comparar Precios">Rate Comparison</h3>
+          <p data-en="Shopping insurance? We'll pull quotes from multiple carriers and find you a better rate — even with tickets or an SR-22/FR-44." data-es="¿Buscando seguro? Comparamos varias compañías y te conseguimos mejor precio — aunque tengas multas o SR-22/FR-44.">Shopping insurance? We'll pull quotes from multiple carriers and find you a better rate — even with tickets or an SR-22/FR-44.</p>
+          <a href="#contact" class="service-link">
+            <span data-en="Compare now" data-es="Comparar">Compare now</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">06</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4 C16 4 10 10 10 18 C10 28 24 44 24 44 C24 44 38 28 38 18 C38 10 32 4 24 4 Z" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="24" cy="18" r="5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 data-en="Walk-In Service" data-es="Servicio Sin Cita">Walk-In Service</h3>
+          <p data-en="Come in whenever. Real office, real person behind the desk. Sit down, get insured, and leave with proof in hand." data-es="Ven cuando quieras. Oficina real, persona real atendiendo. Siéntate, asegúrate y sal con comprobante en mano.">Come in whenever. Real office, real person behind the desk. Sit down, get insured, and leave with proof in hand.</p>
+          <a href="#visit" class="service-link">
+            <span data-en="Get directions" data-es="Cómo llegar">Get directions</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+      </div>
+
+      <div class="services-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>
+        <span data-en="Commercial insurance options also available — ask us about coverage for your business." data-es="También ofrecemos seguro comercial — pregúntanos por la cobertura para tu negocio.">Commercial insurance options also available — ask us about coverage for your business.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SR-22 / FR-44 Deep Dive -->
+  <section class="sr22" id="sr22">
+    <div class="sr22-bg">
+      <div class="sr22-grid"></div>
+    </div>
+    <div class="container">
+      <div class="sr22-inner">
+        <div class="sr22-content">
+          <span class="eyebrow eyebrow-light" data-en="Specialty Filings" data-es="Trámites Especiales">Specialty Filings</span>
+          <h2 class="section-title section-title-light"
+            data-en="SR-22 or FR-44? We file it today."
+            data-es="¿SR-22 o FR-44? Lo tramitamos hoy.">
+            SR-22 or FR-44? We file it today.
+          </h2>
+          <p class="sr22-lead"
+            data-en="If Virginia's DMV is asking for proof of financial responsibility, we'll get it filed electronically the same day — so you can stop worrying about your license and start driving again."
+            data-es="Si el DMV de Virginia te pide comprobante de responsabilidad financiera, lo tramitamos electrónicamente el mismo día — para que dejes de preocuparte por tu licencia y vuelvas a manejar.">
+            If Virginia's DMV is asking for proof of financial responsibility, we'll get it filed electronically the same day — so you can stop worrying about your license and start driving again.
+          </p>
+
+          <div class="sr22-split">
+            <div class="sr22-col">
+              <div class="sr22-col-tag">SR-22</div>
+              <h3 data-en="What is it?" data-es="¿Qué es?">What is it?</h3>
+              <p data-en="A certificate Virginia requires after certain traffic violations or license suspensions — proving you carry the state's minimum liability coverage." data-es="Un certificado que Virginia requiere después de ciertas infracciones o suspensiones de licencia — que prueba que tienes la cobertura mínima del estado.">A certificate Virginia requires after certain traffic violations or license suspensions — proving you carry the state's minimum liability coverage.</p>
+              <ul class="sr22-list">
+                <li data-en="Filed electronically with the DMV" data-es="Tramitado electrónicamente con el DMV">Filed electronically with the DMV</li>
+                <li data-en="Typically required for 3 years" data-es="Usualmente requerido por 3 años">Typically required for 3 years</li>
+                <li data-en="We keep the filing active for you" data-es="Mantenemos el trámite activo por ti">We keep the filing active for you</li>
+              </ul>
+            </div>
+
+            <div class="sr22-divider"></div>
+
+            <div class="sr22-col">
+              <div class="sr22-col-tag">FR-44</div>
+              <h3 data-en="What is it?" data-es="¿Qué es?">What is it?</h3>
+              <p data-en="Virginia's higher-limit certificate — usually required after a DUI or similar serious offense. Same idea as SR-22, just with double the coverage limits." data-es="El certificado de Virginia con límites más altos — usualmente requerido después de un DUI u ofensa similar. Misma idea que el SR-22, con el doble de cobertura.">Virginia's higher-limit certificate — usually required after a DUI or similar serious offense. Same idea as SR-22, just with double the coverage limits.</p>
+              <ul class="sr22-list">
+                <li data-en="Higher liability limits required" data-es="Se requieren límites más altos">Higher liability limits required</li>
+                <li data-en="Typically required for 3 years" data-es="Usualmente requerido por 3 años">Typically required for 3 years</li>
+                <li data-en="Monthly payment plans available" data-es="Planes de pago mensual disponibles">Monthly payment plans available</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sr22-cta">
+            <a href="tel:7577039595" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              <span data-en="Call 757-703-9595" data-es="Llama 757-703-9595">Call 757-703-9595</span>
+            </a>
+            <a href="https://wa.me/17573771511" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span data-en="WhatsApp Us" data-es="WhatsApp">WhatsApp Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Why Us -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="eyebrow" data-en="About Seguro" data-es="Sobre Seguro">About Seguro</span>
+          <h2 class="section-title"
+            data-en="New in town. Not new to the business."
+            data-es="Nuevos en la ciudad. No nuevos en el negocio.">
+            New in town. Not new to the business.
+          </h2>
+          <p class="about-lead"
+            data-en="Seguro Insurance Center is a local, independent agency in Williamsburg, VA. No call centers. No endless hold music. Just a real office, a real person, and straight answers — in English or en español."
+            data-es="Seguro Insurance Center es una agencia local e independiente en Williamsburg, VA. Sin call centers. Sin música de espera eterna. Solo una oficina real, una persona real, y respuestas directas — en inglés o en español.">
+            Seguro Insurance Center is a local, independent agency in Williamsburg, VA. No call centers. No endless hold music. Just a real office, a real person, and straight answers — in English or en español.
+          </p>
+
+          <div class="about-points">
+            <div class="about-point">
+              <div class="about-point-num">01</div>
+              <div>
+                <h4 data-en="Independent means options" data-es="Independiente significa opciones">Independent means options</h4>
+                <p data-en="We shop multiple carriers, so you get the right rate instead of whatever one company offers." data-es="Comparamos varias compañías, para que obtengas el precio correcto en vez de lo que una sola ofrezca.">We shop multiple carriers, so you get the right rate instead of whatever one company offers.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-num">02</div>
+              <div>
+                <h4 data-en="Local office, in-person service" data-es="Oficina local, servicio en persona">Local office, in-person service</h4>
+                <p data-en="Come in, sit down, get insured the same day. No app-only nonsense when something actually goes wrong." data-es="Ven, siéntate y asegúrate el mismo día. Nada de apps cuando de verdad algo sale mal.">Come in, sit down, get insured the same day. No app-only nonsense when something actually goes wrong.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-num">03</div>
+              <div>
+                <h4 data-en="Bilingual from day one" data-es="Bilingüe desde el primer día">Bilingual from day one</h4>
+                <p data-en="Se habla español. Whether you're filing a claim, reading a policy, or asking a hard question — we'll do it in your language." data-es="Se habla español. Ya sea una reclamación, leer una póliza, o una pregunta difícil — lo hacemos en tu idioma.">Se habla español. Whether you're filing a claim, reading a policy, or asking a hard question — we'll do it in your language.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-stat-card about-stat-card-1">
+            <div class="stat-label" data-en="Same-day" data-es="El mismo día">Same-day</div>
+            <div class="stat-value" data-en="Coverage" data-es="Cobertura">Coverage</div>
+            <div class="stat-note" data-en="Walk in. Drive out insured." data-es="Entra. Sal asegurado.">Walk in. Drive out insured.</div>
+          </div>
+          <div class="about-stat-card about-stat-card-2">
+            <div class="stat-label" data-en="Licensed in" data-es="Licenciados en">Licensed in</div>
+            <div class="stat-value">Virginia</div>
+            <div class="stat-note" data-en="Independent local agency" data-es="Agencia local independiente">Independent local agency</div>
+          </div>
+          <div class="about-stat-card about-stat-card-3">
+            <div class="stat-label" data-en="Specialty" data-es="Especialidad">Specialty</div>
+            <div class="stat-value">SR-22 · FR-44</div>
+            <div class="stat-note" data-en="Filed electronically, same day" data-es="Tramitado electrónicamente, el mismo día">Filed electronically, same day</div>
+          </div>
+          <div class="about-stat-card about-stat-card-4">
+            <div class="stat-label" data-en="Service" data-es="Servicio">Service</div>
+            <div class="stat-value" data-en="Bilingual" data-es="Bilingüe">Bilingual</div>
+            <div class="stat-note" data-en="English · Español" data-es="Inglés · Español">English · Español</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <span class="eyebrow" data-en="How It Works" data-es="Cómo Funciona">How It Works</span>
+        <h2 class="section-title"
+          data-en="Three steps. No runaround."
+          data-es="Tres pasos. Sin vueltas.">
+          Three steps. No runaround.
+        </h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="process-num">01</div>
+          <div class="process-line"></div>
+          <h3 data-en="Reach out" data-es="Contáctanos">Reach out</h3>
+          <p data-en="Call, message, or walk in. Tell us what you drive and what you need — auto, SR-22, or FR-44." data-es="Llámanos, mándanos mensaje, o pasa por la oficina. Dinos qué manejas y qué necesitas — auto, SR-22, o FR-44.">Call, message, or walk in. Tell us what you drive and what you need — auto, SR-22, or FR-44.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">02</div>
+          <div class="process-line"></div>
+          <h3 data-en="Get your quote" data-es="Recibe tu cotización">Get your quote</h3>
+          <p data-en="We shop carriers and pull the best rate for your situation — even with tickets, suspensions, or a required filing." data-es="Comparamos aseguradoras y te conseguimos el mejor precio — aunque tengas multas, suspensiones, o un trámite requerido.">We shop carriers and pull the best rate for your situation — even with tickets, suspensions, or a required filing.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">03</div>
+          <div class="process-line"></div>
+          <h3 data-en="Drive covered" data-es="Maneja asegurado">Drive covered</h3>
+          <p data-en="Pay your down payment, we file everything with the DMV, and you leave with proof of insurance in hand." data-es="Paga el enganche, tramitamos todo con el DMV, y sales con el comprobante en mano.">Pay your down payment, we file everything with the DMV, and you leave with proof of insurance in hand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Us / Map -->
+  <section class="visit" id="visit">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <span class="eyebrow" data-en="Visit Us" data-es="Visítanos">Visit Us</span>
+          <h2 class="section-title"
+            data-en="A real office. A real person."
+            data-es="Una oficina real. Una persona real.">
+            A real office. A real person.
+          </h2>
+          <p class="visit-lead" data-en="Stop by during business hours — walk-ins are always welcome." data-es="Pasa durante el horario de atención — la atención sin cita siempre es bienvenida.">Stop by during business hours — walk-ins are always welcome.</p>
+
+          <div class="visit-block">
+            <div class="visit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="visit-label" data-en="Address" data-es="Dirección">Address</div>
+              <div class="visit-text">8934-A Pocahontas Trail<br/>Williamsburg, VA 23185</div>
+              <a href="https://maps.google.com/?q=8934-A+Pocahontas+Trail+Williamsburg+VA+23185" target="_blank" rel="noopener" class="visit-link" data-en="Get directions →" data-es="Cómo llegar →">Get directions →</a>
+            </div>
+          </div>
+
+          <div class="visit-block">
+            <div class="visit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="visit-label" data-en="Hours" data-es="Horario">Hours</div>
+              <div class="visit-hours">
+                <div><span data-en="Mon – Fri" data-es="Lun – Vie">Mon – Fri</span><span>10:00 AM – 6:00 PM</span></div>
+                <div><span data-en="Saturday" data-es="Sábado">Saturday</span><span>9:00 AM – 12:00 PM</span></div>
+                <div><span data-en="Sunday" data-es="Domingo">Sunday</span><span data-en="Closed" data-es="Cerrado">Closed</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="visit-block">
+            <div class="visit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="visit-label" data-en="Contact" data-es="Contacto">Contact</div>
+              <div class="visit-contact-row">
+                <a href="tel:7577039595" class="visit-contact-link">
+                  <span class="visit-contact-tag" data-en="Phone" data-es="Teléfono">Phone</span>
+                  <span class="visit-contact-val">757-703-9595</span>
+                </a>
+                <a href="https://wa.me/17573771511" target="_blank" rel="noopener" class="visit-contact-link visit-contact-link-wa">
+                  <span class="visit-contact-tag">Text / WhatsApp</span>
+                  <span class="visit-contact-val">757-377-1511</span>
+                </a>
+              </div>
+              <div class="visit-sub" data-en="Walk-ins welcome · Se habla español" data-es="Atención sin cita · Se habla español">Walk-ins welcome · Se habla español</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visit-map">
+          <iframe
+            src="https://www.google.com/maps?q=8934-A+Pocahontas+Trail+Williamsburg+VA+23185&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-badge">
+            <div class="map-badge-shield">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M16 2 L28 7 V17 C28 24 22 29 16 31 C10 29 4 24 4 17 V7 Z" fill="var(--teal)" opacity="0.9"/><path d="M16 2 L28 7 V17 C28 24 22 29 16 31 C10 29 4 24 4 17 V7 Z" stroke="#fff" stroke-width="1.2" fill="none"/></svg>
+            </div>
+            <div>
+              <div class="map-badge-name">Seguro Insurance Center</div>
+              <div class="map-badge-addr" data-en="Pocahontas Trail · Williamsburg" data-es="Pocahontas Trail · Williamsburg">Pocahontas Trail · Williamsburg</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <span class="eyebrow" data-en="FAQ" data-es="Preguntas">FAQ</span>
+        <h2 class="section-title"
+          data-en="Quick answers."
+          data-es="Respuestas rápidas.">
+          Quick answers.
+        </h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span data-en="How fast can I get insured?" data-es="¿Qué tan rápido me aseguro?">How fast can I get insured?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer" data-en="Same day. Walk in with your license, vehicle info, and a down payment — and you'll leave with an active policy and proof of insurance in hand." data-es="El mismo día. Pasa con tu licencia, información del vehículo, y el enganche — y sales con una póliza activa y comprobante de seguro.">Same day. Walk in with your license, vehicle info, and a down payment — and you'll leave with an active policy and proof of insurance in hand.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-en="Can you help if I have tickets or a suspension?" data-es="¿Me ayudan si tengo multas o suspensión?">Can you help if I have tickets or a suspension?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer" data-en="Yes. We specialize in high-risk situations — tickets, accidents, SR-22, FR-44, lapsed coverage. We work with carriers that accept real-world situations." data-es="Sí. Nos especializamos en situaciones de alto riesgo — multas, accidentes, SR-22, FR-44, cobertura vencida. Trabajamos con aseguradoras que aceptan situaciones reales.">Yes. We specialize in high-risk situations — tickets, accidents, SR-22, FR-44, lapsed coverage. We work with carriers that accept real-world situations.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-en="Do I need an appointment?" data-es="¿Necesito cita?">Do I need an appointment?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer" data-en="No. Walk-ins are welcome during regular hours. If you'd rather, you can call, text, or send the quick form on this page and we'll reach out." data-es="No. La atención sin cita es bienvenida en horario regular. Si prefieres, puedes llamar, enviar mensaje, o usar el formulario rápido en esta página y te contactamos.">No. Walk-ins are welcome during regular hours. If you'd rather, you can call, text, or send the quick form on this page and we'll reach out.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-en="How are the monthly payments?" data-es="¿Cómo son los pagos mensuales?">How are the monthly payments?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer" data-en="Flexible. Most customers put a down payment and split the rest across the policy term. We'll show you the exact numbers before you sign anything." data-es="Flexibles. La mayoría paga un enganche y divide el resto durante el periodo de la póliza. Te mostramos los números exactos antes de firmar.">Flexible. Most customers put a down payment and split the rest across the policy term. We'll show you the exact numbers before you sign anything.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-en="Do you serve customers who speak Spanish?" data-es="¿Atienden en español?">Do you serve customers who speak Spanish?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer" data-en="Absolutely. Se habla español — from the quote to the filing to the renewal, all in your language." data-es="Por supuesto. Se habla español — desde la cotización hasta el trámite y la renovación, todo en tu idioma.">Absolutely. Se habla español — from the quote to the filing to the renewal, all in your language.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="contact" id="contact">
+    <div class="contact-bg">
+      <div class="contact-grid-bg"></div>
+      <div class="contact-glow"></div>
+    </div>
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <span class="eyebrow eyebrow-light" data-en="Get Started" data-es="Empieza">Get Started</span>
+          <h2 class="section-title section-title-light"
+            data-en="Message me. I'll take care of you."
+            data-es="Mándame mensaje. Yo te ayudo.">
+            Message me. I'll take care of you.
+          </h2>
+          <p class="contact-lead"
+            data-en="Fill out the form or call the office directly. Real quotes from a real person — usually within the same business day."
+            data-es="Llena el formulario o llama a la oficina. Cotizaciones reales de una persona real — normalmente el mismo día.">
+            Fill out the form or call the office directly. Real quotes from a real person — usually within the same business day.
+          </p>
+
+          <div class="contact-direct">
+            <a href="tel:7577039595" class="contact-direct-item">
+              <div class="cdi-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="cdi-label" data-en="Call Now" data-es="Llámanos">Call Now</div>
+                <div class="cdi-value">757-703-9595</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/17573771511" target="_blank" rel="noopener" class="contact-direct-item contact-direct-item-whatsapp">
+              <div class="cdi-icon cdi-icon-whatsapp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <div class="cdi-label" data-en="Text / WhatsApp" data-es="Texto / WhatsApp">Text / WhatsApp</div>
+                <div class="cdi-value">757-377-1511</div>
+              </div>
+            </a>
+
+            <a href="https://maps.google.com/?q=8934-A+Pocahontas+Trail+Williamsburg+VA+23185" target="_blank" rel="noopener" class="contact-direct-item">
+              <div class="cdi-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              </div>
+              <div>
+                <div class="cdi-label" data-en="Visit Us" data-es="Visítanos">Visit Us</div>
+                <div class="cdi-value">8934-A Pocahontas Trail</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label>
+              <span class="form-label form-label-light" data-en="Full Name" data-es="Nombre Completo">Full Name</span>
+              <input type="text" name="name" required />
+            </label>
+          </div>
+          <div class="form-grid">
+            <label>
+              <span class="form-label form-label-light" data-en="Phone" data-es="Teléfono">Phone</span>
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              <span class="form-label form-label-light" data-en="Email" data-es="Correo">Email</span>
+              <input type="email" name="email" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span class="form-label form-label-light" data-en="Service Needed" data-es="Servicio Necesitado">Service Needed</span>
+              <select name="service" required>
+                <option value="" data-en="Select one" data-es="Selecciona">Select one</option>
+                <option value="auto" data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</option>
+                <option value="sr22" data-en="SR-22 Filing" data-es="Trámite SR-22">SR-22 Filing</option>
+                <option value="fr44" data-en="FR-44 Filing" data-es="Trámite FR-44">FR-44 Filing</option>
+                <option value="compare" data-en="Compare Rates" data-es="Comparar Precios">Compare Rates</option>
+                <option value="other" data-en="Something Else" data-es="Otra Cosa">Something Else</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span class="form-label form-label-light" data-en="Tell us your situation (optional)" data-es="Cuéntanos tu situación (opcional)">Tell us your situation (optional)</span>
+              <textarea name="message" rows="3" data-en-placeholder="Vehicle info, tickets, DMV letter, anything we should know…" data-es-placeholder="Información del auto, multas, carta del DMV, lo que debemos saber…" placeholder="Vehicle info, tickets, DMV letter, anything we should know…"></textarea>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-large">
+            <span data-en="Send Message" data-es="Enviar Mensaje">Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <p class="form-note form-note-light" data-en="We'll reach out the same business day. Usually within an hour." data-es="Te contactamos el mismo día hábil. Usualmente en una hora.">We'll reach out the same business day. Usually within an hour.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo logo-footer">
+            <span class="logo-mark">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 3 L42 9 V23 C42 34 34 42 24 46 C14 42 6 34 6 23 V9 Z" fill="var(--teal)" opacity="0.2"/>
+                <path d="M24 3 L42 9 V23 C42 34 34 42 24 46 C14 42 6 34 6 23 V9 Z" stroke="var(--teal-light)" stroke-width="1.8" fill="none"/>
+                <path d="M16 26 C16 22 19 20 22 20 L26 20 C29 20 32 22 32 26 L32 28 L16 28 Z" stroke="#fff" stroke-width="1.8" fill="none"/>
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-primary">SEGURO</span>
+              <span class="logo-secondary">INSURANCE CENTER</span>
+            </span>
+          </a>
+          <p class="footer-tag"
+            data-en="New in town. Not new to the business. Auto insurance, SR-22 & FR-44 filings — same day, bilingual service, real office."
+            data-es="Nuevos en la ciudad. No nuevos en el negocio. Seguro de auto, SR-22 y FR-44 — el mismo día, servicio bilingüe, oficina real.">
+            New in town. Not new to the business. Auto insurance, SR-22 & FR-44 filings — same day, bilingual service, real office.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-en="Services" data-es="Servicios">Services</h5>
+          <ul>
+            <li><a href="#services" data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</a></li>
+            <li><a href="#sr22">SR-22</a></li>
+            <li><a href="#sr22">FR-44</a></li>
+            <li><a href="#services" data-en="Rate Comparison" data-es="Comparar Precios">Rate Comparison</a></li>
+            <li><a href="#services" data-en="Commercial Insurance" data-es="Seguro Comercial">Commercial Insurance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-en="Office" data-es="Oficina">Office</h5>
+          <ul>
+            <li>8934-A Pocahontas Trail</li>
+            <li>Williamsburg, VA 23185</li>
+            <li><a href="tel:7577039595">Call: 757-703-9595</a></li>
+            <li><a href="https://wa.me/17573771511" target="_blank" rel="noopener">Text/WhatsApp: 757-377-1511</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-en="Hours" data-es="Horario">Hours</h5>
+          <ul>
+            <li><span data-en="Mon–Fri:" data-es="Lun–Vie:">Mon–Fri:</span> 10AM – 6PM</li>
+            <li><span data-en="Saturday:" data-es="Sábado:">Saturday:</span> 9AM – 12PM</li>
+            <li><span data-en="Sunday:" data-es="Domingo:">Sunday:</span> <span data-en="Closed" data-es="Cerrado">Closed</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Seguro Insurance Center. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></p>
+        <p class="footer-legal" data-en="Licensed independent insurance agency · Virginia" data-es="Agencia de seguros independiente licenciada · Virginia">Licensed independent insurance agency · Virginia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
